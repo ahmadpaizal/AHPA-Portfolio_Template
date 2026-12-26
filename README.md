@@ -53,4 +53,4 @@ Also update `<title>` and meta tags in `index.html` and the app name/description
 
 ## License
 
-Feel free to use, adapt, and publish as your own portfolio.
+MIT - Feel free to use, adapt, and publish as your own portfolio.
